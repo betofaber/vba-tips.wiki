@@ -1,6 +1,6 @@
 # Special characters like "ü, á, ô" doesn't work after an "?"
 
-I tried to create a mailto function on Google sheets that looked like this:
+I tried to create a mailto function on Google Sheets that looked like this:
 <br/><br/>
 ```
 =HIPERLINK ("mailto:"&C25&"?subject=Análise de Satisfação&""&body=Olá, "&B25&"!
